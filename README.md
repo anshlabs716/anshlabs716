@@ -117,7 +117,7 @@ My main ecosystem is built around **Debian Linux and Android which is N/A at the
 <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian">
 </p>
 
-I use **Android with DerpFest** on mobile and **Debian with KDE Plasma** on desktop.
+I use **Android which is N/A because my pixel broke** on mobile and **Debian with KDE Plasma** on desktop.
 
 ---
 
