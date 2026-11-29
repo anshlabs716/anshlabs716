@@ -109,7 +109,7 @@ I like using a mix of open-source and proprietary tools depending on what works 
 
 ## 🌐 My Ecosystem
 
-My main ecosystem is built around **Debian Linux and Android with DerpFest**, with a focus on flexibility, customization and FOSS.
+My main ecosystem is built around **Debian Linux and Android which is N/A at the moment**, with a focus on flexibility, customization and FOSS.
 
 <p>
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
