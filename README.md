@@ -35,12 +35,12 @@
 
 ---
 
-## 🤝 Friends & Mentors
+## 🤝 Friends & coding buddies
 
-- [@JaiGuyIsland](https://github.com/JaiGuyIsland) — **tomahawkkat** (friend)
-- [@wizzomafizzo](https://github.com/wizzomafizzo) — **Callan Barrett** (mentor)
-- [@Gurjas9090](https://github.com/Gurjas9090) (mentor)
-- [@shozanthebozan](https://github.com/shozanthebozan) (friend)
+- [@JaiGuyIsland](https://github.com/JaiGuyIsland) — **tomahawkkat** 
+- [@wizzomafizzo](https://github.com/wizzomafizzo) — **Callan Barrett**
+- [@Gurjas9090](https://github.com/Gurjas9090)
+- [@shozanthebozan](https://github.com/shozanthebozan) 
 
 ---
 
