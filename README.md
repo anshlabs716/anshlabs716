@@ -39,8 +39,8 @@
 
 - [@JaiGuyIsland](https://github.com/JaiGuyIsland) — **tomahawkkat** 
 - [@wizzomafizzo](https://github.com/wizzomafizzo) — **Callan Barrett**
-- [@Gurjas9090](https://github.com/Gurjas9090)
-- [@shozanthebozan](https://github.com/shozanthebozan) 
+- [@Gurjas9090](https://github.com/Gurjas9090)     — **gurjas**
+- [@shozanthebozan](https://github.com/shozanthebozan) — **shazain**
 
 ---
 
