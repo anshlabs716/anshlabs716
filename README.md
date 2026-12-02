@@ -37,7 +37,7 @@
 
 ## 🤝 Friends & coding buddies
 
-- [@JaiGuyIsland](https://github.com/JaiGuyIsland) — **tomahawkkat** 
+- [@JaiGuyIsland](https://github.com/JaiGuyIsland) — **jai** 
 - [@wizzomafizzo](https://github.com/wizzomafizzo) — **Callan Barrett**
 - [@Gurjas9090](https://github.com/Gurjas9090)     — **gurjas**
 - [@shozanthebozan](https://github.com/shozanthebozan) — **shazain**
