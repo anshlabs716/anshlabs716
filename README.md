@@ -21,7 +21,6 @@
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
 </p>
 
 <p>
@@ -101,7 +100,7 @@ I like using a mix of open-source and proprietary tools depending on what works 
 <p>
 <img src="https://img.shields.io/badge/VSCodium-2F80ED?style=for-the-badge&logo=vscodium&logoColor=white" alt="VSCodium">
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian">
+<img src="https://img.shields.io/badge/CachyOS-00A4E4?style=for-the-badge&logo=archlinux&logoColor=white" alt="CachyOS">
 <img src="https://img.shields.io/badge/Kate-1B1F23?style=for-the-badge&logo=kate&logoColor=white" alt="Kate">
 </p>
 
@@ -109,7 +108,7 @@ I like using a mix of open-source and proprietary tools depending on what works 
 
 ## 🌐 My Ecosystem
 
-My main ecosystem is built around **Debian Linux and Android which is N/A at the moment**, with a focus on flexibility, customization and FOSS.
+My main ecosystem is built around **CachyOS Linux and Android**, with a focus on flexibility, customization and FOSS.
 
 <p>
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
@@ -117,7 +116,7 @@ My main ecosystem is built around **Debian Linux and Android which is N/A at the
 <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian">
 </p>
 
-I use **Android which is N/A because my pixel broke** on mobile and **Debian with KDE Plasma** on desktop.
+I use **CachyOS with KDE Plasma** on desktop. Android is currently unavailable while I sort out a replacement phone.
 
 ---
 
@@ -144,7 +143,7 @@ I use **Android which is N/A because my pixel broke** on mobile and **Debian wit
 
 ## 🐧 Linux & Systems
 
-**Debian** · KDE Plasma · Git · GCC · Bash · Terminal · Shell scripting · ADB · Fastboot
+**CachyOS** · Arch Linux · KDE Plasma · Git · GCC · Bash · Terminal · Shell scripting · ADB · Fastboot
 
 I enjoy working below the UI — debugging system issues, using terminals, working with Android tooling, and figuring out why something broke.
 
@@ -213,6 +212,10 @@ If you like what I'm building, the best support is to **use my projects, test th
 ### 🐧 Linux · 📱 Android · 🔐 Privacy · 🛡️ Security · 🌎 FOSS
 
 **build. break. fix. ship. 🚀**
+
+<img src="./chibika.webp" width="48" alt="Tiny Chibika">
+
+hey reader! thanks for reading my description thats all for now!
 
 </div>
 
