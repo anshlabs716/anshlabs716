@@ -217,7 +217,7 @@ If you like what I'm building, the best support is to **use my projects, test th
 
 <sub>hey reader! thanks for reading my description thats all for now!</sub>
 
-<img src="./chibika.webp" width="32" alt="Chibika">
+<img src="./chibika.webp" width="48" alt="Chibika">
 
 </div>
 
