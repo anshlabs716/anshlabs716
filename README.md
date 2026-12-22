@@ -113,7 +113,7 @@ My main ecosystem is built around **CachyOS Linux and Android**, with a focus on
 <p>
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
 <img src="https://img.shields.io/badge/KDE%20Plasma-1D99F3?style=for-the-badge&logo=kde&logoColor=white" alt="KDE Plasma">
-<img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian">
+<img src="https://img.shields.io/badge/CachyOS-00A4E4?style=for-the-badge&logo=archlinux&logoColor=white" alt="CachyOS">
 </p>
 
 I use **CachyOS with KDE Plasma** on desktop. Android is currently unavailable while I sort out a replacement phone.
