@@ -213,9 +213,11 @@ If you like what I'm building, the best support is to **use my projects, test th
 
 **build. break. fix. ship. 🚀**
 
-<img src="./chibika.webp" width="48" alt="Tiny Chibika">
+
 
 hey reader! thanks for reading my description thats all for now!
+
+<img src="./chibika.svg" width="16" height="16" alt="Tiny Chibika">
 
 </div>
 
