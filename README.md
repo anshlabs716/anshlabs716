@@ -100,7 +100,7 @@ I like using a mix of open-source and proprietary tools depending on what works 
 <p>
 <img src="https://img.shields.io/badge/VSCodium-2F80ED?style=for-the-badge&logo=vscodium&logoColor=white" alt="VSCodium">
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-[![CachyOS](https://img.shields.io/badge/CachyOS-0A8?logo=cachyos&logoColor=fff)](#)
+<a href="#"><img src="https://img.shields.io/badge/CachyOS-0A8?logo=cachyos&logoColor=fff" alt="CachyOS"></a>
 <img src="https://img.shields.io/badge/Kate-1B1F23?style=for-the-badge&logo=kate&logoColor=white" alt="Kate">
 </p>
 
@@ -113,7 +113,7 @@ My main ecosystem is built around **CachyOS Linux and Android**, with a focus on
 <p>
 <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
 <img src="https://img.shields.io/badge/KDE%20Plasma-1D99F3?style=for-the-badge&logo=kde&logoColor=white" alt="KDE Plasma">
-[![CachyOS](https://img.shields.io/badge/CachyOS-0A8?logo=cachyos&logoColor=fff)](#)
+<a href="#"><img src="https://img.shields.io/badge/CachyOS-0A8?logo=cachyos&logoColor=fff" alt="CachyOS"></a>
 </p>
 
 I use **CachyOS with KDE Plasma** on desktop. Android is currently unavailable while I sort out a replacement phone.
